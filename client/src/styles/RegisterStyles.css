@@ -1,0 +1,270 @@
+/* Import Google Font: Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* Global font styles */
+body, input, button, select, textarea {
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+/* Login Page Styles */
+.home-main-bg {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #f7fafc 65%, #caeaff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-container {
+  display: flex;
+  width: 85%;
+  max-width: 1200px;
+  height: 80vh;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 4px 32px rgba(0, 0, 0, 0.1);
+  border-radius: 24px;
+  overflow: hidden;
+  flex-wrap: nowrap; /* Prevent wrapping to keep layout consistent */
+}
+
+.login-left {
+  flex: 1.2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #caeaff 0%, #a777e3 100%);
+  padding: 0; /* Removed padding for full image fill */
+  height: 100%; /* Fill container height */
+  position: relative;
+  min-width: 300px; /* Minimum width to maintain layout */
+}
+
+.image-container {
+  width: 100%;
+  height: 100%;
+  display: block;
+  position: relative;
+}
+
+.login-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  display: block;
+}
+
+.image-fallback {
+  display: none;
+  text-align: center;
+  color: white;
+}
+
+.image-fallback h2 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+}
+
+.image-fallback p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+}
+
+.login-right {
+  flex: 1.5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 30px; /* Reduced padding for better containment */
+  overflow-y: auto; /* Allows scroll if form content overflows */
+  min-width: 320px; /* Prevents shrinkage causing overflow */
+  box-sizing: border-box;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box; /* Ensure padding/border included in width */
+}
+
+.login-form h2 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #4499e3;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.login-form .ant-form-item {
+  margin-bottom: 8px; /* Further reduced space between form items */
+}
+
+.ant-form-item-label > label {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  color: #585b63;
+  font-size: 1rem;
+}
+
+.ant-input,
+.ant-input-password {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  padding: 6px 12px; /* Reduced vertical and horizontal padding */
+  line-height: 1.2;
+  font-size: 0.95rem;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #d9d9d9;
+  box-sizing: border-box;
+}
+
+.ant-input:focus {
+  border-color: #4499e3;
+  box-shadow: 0 0 0 2px rgba(68, 153, 227, 0.2);
+}
+
+.ant-input-password .ant-input-suffix {
+  margin-top: 0; /* Align suffix icons with smaller input */
+}
+
+.ant-input-password .ant-input-suffix svg {
+  vertical-align: middle;
+  height: 18px;
+  width: 18px;
+}
+
+.login-button {
+  width: 100%;
+  background: linear-gradient(135deg, #ffc83d, #ffb300); /* Gradient yellow */
+  color: #222;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(255, 184, 0, 0.4);
+  transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.15s ease;
+  text-align: center;
+  display: inline-block;
+  margin-top: 6px;
+  box-sizing: border-box;
+}
+
+.login-button:hover {
+  background: linear-gradient(135deg, #ffcf57, #ffb91c);
+  box-shadow: 0 6px 12px rgba(255, 184, 0, 0.6);
+  transform: translateY(-2px);
+}
+
+.login-button:active {
+  background: linear-gradient(135deg, #e6ac00, #cc9900);
+  box-shadow: 0 2px 4px rgba(204, 153, 0, 0.7);
+  transform: translateY(0);
+}
+
+.login-button:focus {
+  outline: 3px solid #ffcf57;
+  outline-offset: 2px;
+}
+
+/* Optional: Different style for secondary button */
+.btn-secondary.login-button {
+  background: linear-gradient(135deg, #ddd, #bbb);
+  color: #444;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn-secondary.login-button:hover {
+  background: linear-gradient(135deg, #eee, #ccc);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-secondary.login-button:active {
+  background: linear-gradient(135deg, #ccc, #aaa);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.login-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  color: #4499e3;
+  cursor: pointer;
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+  padding: 0;
+}
+
+.btn-link:hover {
+  text-decoration: underline;
+  color: #3a85c7;
+}
+
+.register-btn {
+  color: #ffc83d;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+}
+
+.register-btn:hover {
+  color: #ffd955;
+}
+
+/* Responsive styles */
+@media (max-width: 992px) {
+  .login-container {
+    flex-direction: column;
+    height: auto;
+    width: 90%;
+  }
+
+  .login-left,
+  .login-right {
+    flex: none;
+    width: 100%;
+    padding: 30px 20px;
+    min-width: auto;
+  }
+
+  .login-left {
+    height: 300px;
+  }
+
+  .login-form {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .login-actions {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .login-form h2 {
+    font-size: 1.7rem;
+  }
+}

@@ -1,0 +1,163 @@
+/* PredictionHistory.css */
+.prediction-history-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+  padding: 2rem;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.prediction-history-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(120, 119, 198, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 90% 80%, rgba(255, 119, 198, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 60% 30%, rgba(120, 219, 255, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.page-title {
+  color: white;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.filters-container {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.filters-container label {
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.filters-container select {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  color: #1e293b;
+  margin-left: 0.5rem;
+}
+
+.table-section {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid #e2e8f0;
+  overflow-x: auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  /* Auto scroll will be applied via inline styles */
+}
+
+.prediction-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #1e293b;
+}
+
+.prediction-table th,
+.prediction-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.prediction-table th {
+  background: #f8fafc;
+  font-weight: 600;
+  color: #1e293b;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.prediction-table tr:hover {
+  background: #86a9ce;
+}
+
+/* Style for prediction job roles */
+.prediction-table td:nth-child(8), 
+.prediction-table td:nth-child(10), 
+.prediction-table td:nth-child(11) {
+  font-weight: 600;
+  color: #2563eb;
+}
+
+/* Style for confidence percentage (only for 1st prediction) */
+.prediction-table td:nth-child(9) {
+  color: #059669;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.prediction-table {
+  min-width: 1000px; /* Ensure table has minimum width for all columns */
+}
+
+.layout-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.chart-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.chart-card h2 {
+  color: #1e293b;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.loader, .error-message, .empty-message {
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Custom scrollbar for table */
+.table-section::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.table-section::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.table-section::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.table-section::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
